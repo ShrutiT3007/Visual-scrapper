@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Visual Scraper - Phase 1",
+  "version": "1.0.0",
+  "description": "Visually select webpage elements, preview extracted values, and export reusable Python Playwright scrapers.",
+  "permissions": ["activeTab", "scripting", "storage", "sidePanel"],
+  "host_permissions": ["http://*/*", "https://*/*", "file:///*"],
+  "content_scripts": [
+    { "matches": ["http://*/*", "https://*/*", "file:///*"], "js": ["content.js"], "run_at": "document_idle" }
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Open Visual Scraper" },
+  "side_panel": { "default_path": "sidepanel.html" }
+}

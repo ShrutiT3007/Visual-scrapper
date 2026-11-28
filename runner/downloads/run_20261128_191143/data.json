@@ -1,0 +1,26 @@
+{
+  "_metadata": {
+    "source_url": "https://microsure.axisb.com/MicroSureWeb/CMATransactions/CMATransactions",
+    "captured_at": "2026-11-28T13:44:10.877582+00:00",
+    "field_count": 5,
+    "failed_field_count": 2
+  },
+  "data": {
+    "div_pn1f0": "Report generation added to Queue. Download from the [Recent Downloads] section.\n\n\nOK",
+    "td_7gwdg": "Recent Downloads",
+    "td_lysc3": "Request Id\n\t\nSelected Params\n\t\nRequest DateTime\n\t\nQueue Status\n\t\nDownload\n4781269\tHierarchy: HO, Date: 26 Nov 2026 - 28 Nov 2026, Collection Type: Cash, CMA Provider:\t28 Nov 2026 07:14\tGeneration in Queue\t\n4781262\tHierarchy: HO, Date: 26 Nov 2026 - 28 Nov 2026, Collection Type: Cash, CMA Provider:\t28 Nov 2026 07:11\tNo Data found\t\n4781253\tHierarchy: HO, Date: 26 Nov 2026 - 28 Nov 2026, Collection Type: Cash, CMA Provider:\t28 Nov 2026 07:05\tNo Data found",
+    "div_vdtq8": "4781269\tHierarchy: HO, Date: 26 Nov 2026 - 28 Nov 2026, Collection Type: Cash, CMA Provider:\t28 Nov 2026 07:14\tGeneration in Queue\t\n4781262\tHierarchy: HO, Date: 26 Nov 2026 - 28 Nov 2026, Collection Type: Cash, CMA Provider:\t28 Nov 2026 07:11\tNo Data found\t\n4781253\tHierarchy: HO, Date: 26 Nov 2026 - 28 Nov 2026, Collection Type: Cash, CMA Provider:\t28 Nov 2026 07:05\tNo Data found",
+    "div_mqusl": "4781269\tHierarchy: HO, Date: 26 Nov 2026 - 28 Nov 2026, Collection Type: Cash, CMA Provider:\t28 Nov 2026 07:14\tGeneration in Queue\t\n4781262\tHierarchy: HO, Date: 26 Nov 2026 - 28 Nov 2026, Collection Type: Cash, CMA Provider:\t28 Nov 2026 07:11\tNo Data found\t\n4781253\tHierarchy: HO, Date: 26 Nov 2026 - 28 Nov 2026, Collection Type: Cash, CMA Provider:\t28 Nov 2026 07:05\tNo Data found"
+  },
+  "downloads": [],
+  "errors": [
+    {
+      "step": "page.goto(\"https://microsure.axisb.com/MicroSureWeb/HomePage/HomePageView\", wait_until=\"domcontentloaded\", timeout=60000)",
+      "error": "Page.goto: net::ERR_ABORTED at https://microsure.axisb.com/MicroSureWeb/HomePage/HomePageView"
+    },
+    {
+      "step": "page.locator(\"td#\\\\37 54e86ae-4541-4db5-9522-5a8480092527 > span\").click()",
+      "error": "Locator.click: Timeout 10000ms exceeded."
+    }
+  ]
+}

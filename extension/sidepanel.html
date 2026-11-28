@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Visual Scraper</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Visual Scraper</h1>
+      <p>Pick elements · preview values · export Playwright</p>
+    </div>
+    <span id="status" class="pill">Not active</span>
+  </header>
+  <main>
+    <div class="toolbar">
+      <button id="modeRecord" class="primary">● Record actions</button>
+      <button id="modePick">◎ Pick data</button>
+      <button id="modeOff">Pause</button>
+      <button id="clear" class="quiet">Clear all</button>
+    </div>
+    <section class="notice">
+      <b>Record actions</b>: browse normally — clicks, typing, Enter, selects and new tabs are recorded as steps.
+      <b>Pick data</b>: click an element on the page to add it as a value to scrape at that point in the flow (page clicks are not recorded or triggered in this mode).
+      Switch between the two as you move through pages.
+    </section>
+    <section>
+      <div class="section-title"><h2>Steps</h2><span id="count">0 steps</span></div>
+      <div id="fields" class="fields empty">No steps recorded yet.</div>
+    </section>
+    <section>
+      <div class="section-title"><h2>Live JSON preview</h2><button id="refresh" class="small">Refresh</button></div>
+      <pre id="json">{}</pre>
+    </section>
+    <section>
+      <div class="section-title"><h2>Generated script preview</h2><span class="muted">Python / Playwright</span></div>
+      <pre id="script" class="script-preview">Select one or more fields to generate the script.</pre>
+    </section>
+    <section>
+      <h2>Export</h2>
+      <div class="export-grid">
+        <button id="exportPy" class="primary" disabled>Download scraper.py</button>
+        <button id="exportJson" disabled>Download scraped_data.json</button>
+      </div>
+      <p class="muted small-text">The Python script replays the recorded steps, then writes the picked values to JSON. Install Python and Playwright, then run it locally. Passwords are never stored: set SCRAPER_SECRET_n environment variables instead.</p>
+    </section>
+    <footer>Local-first · No backend · No page data uploaded</footer>
+  </main>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
